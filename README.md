@@ -66,6 +66,7 @@
 * [pro.elixir_news](https://t.me/proelixir_news) — Новости из мира Elixir
 * [ES.next News](https://t.me/esnextnews) — Еженедельная рассылка новостей про Javascript
 * [Internet of things Community](https://t.me/IoT_community) — Канал IoT сообщества. Новости Интернета вещей и анонсы встреч сообщества.
+* [Coffee&Code](https://t.me/coffeecode) — Анонсы встреч IT-специалистов за кофе в разных городах и онлайн.
 * [devdigect // netcore](https://t.me/dncuug) — ежедневный дайджест новостей посвященных разработке на платформе .NET Core. Поддерживается сообществом .NET Core Ukrainian User Group.
 * [devdigect // xamarin](https://t.me/xamarin_ua) —  дайджест новостей посвященных мобильной разработке с использованием Xamarin.
 * [devdigect // azure](https://t.me/azure_digest) —  дайджест новостей посвященных облачной платформе Microsoft Azure.
@@ -266,6 +267,7 @@
 * [AVRA community](https://t.me/avrahackathon) — Чат для создающих и интересующихся AR/VR технологиями
 * [Python Community Chelyabinsk](https://t.me/pychel) — Чат челябинского сообщества Python-разработчиков
 * [fprog_spb](https://t.me/fprog_spb) — Митап функциональных программистов в СПб
+* [Общий чат Coffee&Code](https://t.me/ChatCoffeeCode) — Разработчики, дизайнеры и другие IT-специалисты знакомятся и обсуждают работу.
 * [Annode webdev](https://t.me/annode) — Чат веб-разработчиков. Frontend, Backend, CMS, БД и другое.
 * [Чат IT-Страны](https://t.me/itbelarustalk) — Чат белорусского IT-сообщества.
 * [Oracle RU](https://t.me/oracle_ru) — Чат про Oracle
@@ -348,8 +350,6 @@
 
 
 ## Мобильная разработка
-
-* [Coffee&Code | Community | Mobile | Android | iOS](https://t.me/coffeeCodeEverywhere) — Канал с регулярными офлайн встречами мобильных разработчиков
 * [iOS Good Reads](https://t.me/iosgr) — Ежедневная порция материалов по iOS разработке
 * [Мобайл: дизайн и разработка](https://t.me/aboutmobile) — Канал для всех, кто создает мобильные приложения
 * [Android Дичь](https://t.me/shitty_android) — Тщательно отобранные статьи и доклады по Android-разработке и смежным темам
@@ -364,7 +364,6 @@
 * [Android Architecture](https://t.me/Android_Architecture) — Чат по архитектуре в андроид приложениях.
 * [Universal Windows Platform](https://t.me/uwp_ru) — Чат разработчиков под Windows и Windows Phone.
 * [StartAndroid](https://t.me/startandroid) — Канал про Android для начинающих и продвинутых
-* [Coffee&Code | Chat | Mobile | Flutter | Android | Kotlin | iOS | Swift](https://t.me/ChatCoffeeCode) — Чат комьюнити мобильных разработчиков Coffee&Code
 
 
 [Назад к оглавлению](#Оглавление)
